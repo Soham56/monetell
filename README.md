@@ -78,7 +78,7 @@ Monetell consists of four primary repositories.
 ### 1. Frontend
 
 **Repository:**
-`[MONETELL FRONTEND REPOSITORY](https://github.com/Soham56/monetell-frontend)`
+[MONETELL FRONTEND REPOSITORY](https://github.com/Soham56/monetell-frontend)
 
 The frontend provides the user-facing Monetell application.
 
@@ -110,7 +110,7 @@ shadcn/ui
 ### 2. Backend
 
 **Repository:**
-`[MONETELL BACKEND REPOSITORY](https://github.com/Soham56/monetell-backend)`
+[MONETELL BACKEND REPOSITORY](https://github.com/Soham56/monetell-backend)
 
 The backend acts as the primary application API and orchestration layer.
 
@@ -147,7 +147,7 @@ Docker
 ### 3. Lambda Functions
 
 **Repository:**
-`[MONTELL LAMBDA FUNCTION REPOSITORY](https://github.com/Soham56/monetell-python)`
+[MONTELL LAMBDA FUNCTION REPOSITORY](https://github.com/Soham56/monetell-python)
 
 This repository contains the asynchronous processing pipeline responsible for converting uploaded bank statements into structured transaction data.
 
@@ -199,7 +199,7 @@ PostgreSQL
 ### 4. Database Migration
 
 **Repository:**
-`[MONETELL DATABASE MIGRATION REPOSITORY](https://github.com/Soham56/monetell-database-migration)`
+[MONETELL DATABASE MIGRATION REPOSITORY](https://github.com/Soham56/monetell-database-migration)
 
 This repository is responsible for managing Monetell's database schema independently from the backend application.
 
@@ -723,11 +723,8 @@ Update the following section with your actual production URLs:
 
 | Service           | Environment | URL              |
 | ----------------- | ----------- | ---------------- |
-| Frontend          | Production  | `[FRONTEND_URL](https://monetell.monetell.workers.dev/)` |
-| Backend API       | Production  | `[BACKEND_URL](https://monetell-backend-latest.onrender.com)`  |
-| API Documentation | Production  | Coming Soon |
-| Database          | Production  | Private          |
-| Object Storage    | Production  | Private          |
+| Frontend          | Production  | [FRONTEND_URL](https://monetell.monetell.workers.dev/) |
+| Backend API       | Production  | [BACKEND_URL](https://monetell-backend-latest.onrender.com)  |
 
 ---
 
@@ -735,10 +732,10 @@ Update the following section with your actual production URLs:
 
 For implementation-specific information, refer to the README of each repository.
 
-* **Frontend:** `[MONETELL FRONTEND REPOSITORY](https://github.com/Soham56/monetell-frontend)`
-* **Backend:** `[MONETELL BACKEND REPOSITORY](https://github.com/Soham56/monetell-backend)`
-* **Lambda Functions:** `[MONTELL LAMBDA FUNCTION REPOSITORY](https://github.com/Soham56/monetell-python)`
-* **Database Migration:** `[MONETELL DATABASE MIGRATION REPOSITORY](https://github.com/Soham56/monetell-database-migration)`
+* **Frontend:** [MONETELL FRONTEND REPOSITORY](https://github.com/Soham56/monetell-frontend)
+* **Backend:** [MONETELL BACKEND REPOSITORY](https://github.com/Soham56/monetell-backend)
+* **Lambda Functions:** [MONTELL LAMBDA FUNCTION REPOSITORY](https://github.com/Soham56/monetell-python)
+* **Database Migration:** [MONETELL DATABASE MIGRATION REPOSITORY](https://github.com/Soham56/monetell-database-migration)
 
 This root repository should contain the **system-level documentation**, while each individual repository should document its own implementation details.
 
@@ -943,12 +940,11 @@ Each repository has a single responsibility while collectively forming the compl
 
 | Resource                    | Link                            |
 | --------------------------- | ------------------------------- |
-| 🌐 Monetell Application     | `[APPLICATION_URL](https://monetell.monetell.workers.dev/)`                |
-| 🎨 Frontend Repository      | `[MONETELL FRONTEND REPOSITORY](https://github.com/Soham56/monetell-frontend)`     |
-| ⚙️ Backend Repository       | `[MONETELL BACKEND REPOSITORY](https://github.com/Soham56/monetell-backend)`      |
-| 🤖 Lambda Repository        | `[MONTELL LAMBDA FUNCTION REPOSITORY](https://github.com/Soham56/monetell-python)`       |
-| 🗄️ DB Migration Repository | `[MONETELL DATABASE MIGRATION REPOSITORY](https://github.com/Soham56/monetell-database-migration)` |
-| 📖 API Documentation        | Coming Soon                |
+| 🌐 Monetell Application     | [APPLICATION_URL](https://monetell.monetell.workers.dev/)                |
+| 🎨 Frontend Repository      | [MONETELL FRONTEND REPOSITORY](https://github.com/Soham56/monetell-frontend)     |
+| ⚙️ Backend Repository       | [MONETELL BACKEND REPOSITORY](https://github.com/Soham56/monetell-backend)      |
+| 🤖 Lambda Repository        | [MONTELL LAMBDA FUNCTION REPOSITORY](https://github.com/Soham56/monetell-python)       |
+| 🗄️ DB Migration Repository | [MONETELL DATABASE MIGRATION REPOSITORY](https://github.com/Soham56/monetell-database-migration) |
 
 ---
 
