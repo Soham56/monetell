@@ -617,45 +617,6 @@ This prevents application deployments and database schema management from being 
 
 ---
 
-# 🧪 Testing
-
-Each repository should maintain its own test suite.
-
-### Backend
-
-```text
-Unit Tests
-Integration Tests
-API Tests
-```
-
-### Lambda
-
-```text
-Parser Tests
-Analyzer Tests
-Transaction Normalization Tests
-Database Integration Tests
-```
-
-### Frontend
-
-```text
-Component Tests
-UI Tests
-API Integration Tests
-```
-
-### Database
-
-```text
-Migration Validation
-Schema Compatibility
-Migration Upgrade Tests
-```
-
----
-
 # 🔄 CI/CD
 
 Each repository can be independently built, tested, and deployed.
