@@ -1,11 +1,21 @@
 # Monetell
 
-\<p align="center">   \<strong>Talk to Your Money. Understand Every Rupee.\</strong> \</p>
+<h1 align="center">Monetell</h1>
 
-\<p align="center">   An AI-powered personal finance platform that turns bank statements into meaningful financial insights — automatically. \</p>
+<p align="center">
+  <strong>Talk to Your Money. Understand Every Rupee.</strong>
+</p>
 
-\<p align="center">   \<a href="[https://monetell.monetell.workers.dev/](https://monetell.monetell.workers.dev/)">Live Application\</a> •   \<a href="[https://github.com/Soham56/monetell-frontend](https://github.com/Soham56/monetell-frontend)">Frontend\</a> •   \<a href="[https://github.com/Soham56/monetell-backend](https://github.com/Soham56/monetell-backend)">Backend\</a> •   \<a href="[https://github.com/Soham56/monetell-python](https://github.com/Soham56/monetell-python)">Processing Engine\</a> \</p>
+<p align="center">
+  An AI-powered personal finance platform that turns bank statements into meaningful financial insights — automatically.
+</p>
 
+<p align="center">
+  <a href="https://monetell.monetell.workers.dev/">Live Application</a> •
+  <a href="https://github.com/Soham56/monetell-frontend">Frontend</a> •
+  <a href="https://github.com/Soham56/monetell-backend">Backend</a> •
+  <a href="https://github.com/Soham56/monetell-python">Processing Engine</a>
+</p>
 ---
 
 ## 📌 Overview
