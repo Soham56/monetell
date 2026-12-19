@@ -605,4 +605,4 @@ flowchart TD
 
 ---
 
-<p align="center">   \<strong>Monetell — Talk to Your Money. Understand Every Rupee.\</strong> \</p>
+<p align="center">   <strong>Monetell — Talk to Your Money. Understand Every Rupee.</strong> </p>
