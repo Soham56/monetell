@@ -9,6 +9,14 @@
 </p>
 
 <p align="center">
+  <img
+    src="monetell-homepage.png"
+    alt="Monetell Homepage Preview"
+    width="100%"
+  />
+</p>
+
+<p align="center">
   <a href="https://monetell.monetell.workers.dev/">Live Application</a> •
   <a href="https://github.com/Soham56/monetell-frontend">Frontend</a> •
   <a href="https://github.com/Soham56/monetell-backend">Backend</a> •
