@@ -14,7 +14,6 @@
   <a href="https://github.com/Soham56/monetell-backend">Backend</a> •
   <a href="https://github.com/Soham56/monetell-python">Processing Engine</a>
 </p>
----
 
 ## 📌 Overview
 
