@@ -31,6 +31,7 @@
   </a>
 </p>
 
+
 ## 📌 Overview
 
 Monetell is an AI-powered personal finance platform designed to simplify how individuals track, understand and manage their money.
