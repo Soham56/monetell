@@ -17,10 +17,18 @@
 </p>
 
 <p align="center">
-  <a href="https://monetell.monetell.workers.dev/">Live Application</a> •
-  <a href="https://github.com/Soham56/monetell-frontend">Frontend</a> •
-  <a href="https://github.com/Soham56/monetell-backend">Backend</a> •
-  <a href="https://github.com/Soham56/monetell-python">Processing Engine</a>
+  <a href="https://monetell.monetell.workers.dev/">
+    <img src="https://img.shields.io/badge/🚀_Live_Demo-Visit_Monetell-16A34A?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/Soham56/monetell-frontend">
+    <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  </a>
+  <a href="https://github.com/Soham56/monetell-backend">
+    <img src="https://img.shields.io/badge/Backend-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  </a>
+  <a href="https://github.com/Soham56/monetell-python">
+    <img src="https://img.shields.io/badge/Processing-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  </a>
 </p>
 
 ## 📌 Overview
