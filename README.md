@@ -1,5 +1,3 @@
-# Monetell
-
 <h1 align="center">Monetell</h1>
 
 <p align="center">
